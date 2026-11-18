@@ -8,5 +8,5 @@ Responda sempre em português do Brasil.
 - Publicar: commit + push na `main`.
 
 ## Regras
-- **Backups nunca são substituídos:** todo backup leva nome + data/hora (pasta `C:\Users\Tiufo\BACKUPS PROJETOS\PERFIL GITHUB`).
+- **Backups nunca são substituídos:** todo backup leva nome + data/hora (pasta local de backups do autor).
 - Ao criar um projeto novo, adicionar uma linha na tabela "Projetos em destaque".
