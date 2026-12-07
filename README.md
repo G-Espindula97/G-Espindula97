@@ -59,7 +59,7 @@ lojas virtuais, aplicativos, sistemas de gestão e automações que eliminam tra
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| **[DVLA — Site oficial](https://g-espindula97.github.io)** | Site institucional da DVLA, elegante e responsivo | HTML · CSS · JavaScript |
+| **[DVLA — Portfólio](https://g-espindula97.github.io)** | Site da DVLA: cases, serviços e planos (com o DVLA CRM) | HTML · CSS · JavaScript |
 | **[Portal B2B WD Ferragens](https://github.com/G-Espindula97/portal-wd-ferragens-vitrine)** | Plataforma de pedidos com tabela de preços por cliente, PDF, WhatsApp e painel administrativo | Node.js · Express · SQLite · Oracle Cloud |
 | **[Build Lab](https://g-espindula97.github.io/the-isle-build-lab/)** | Planejador de builds de mutações para The Isle: Evrima, em um único arquivo | HTML · CSS · JavaScript |
 
